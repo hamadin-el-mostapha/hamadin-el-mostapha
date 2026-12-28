@@ -7,9 +7,11 @@ Basé à Béni Mellal, au Maroc, je conçois et développe des applications web 
 ## Compétences
 
 - **Langages :** JavaScript, PHP, Python
-- **Front-end :** React
-- **Back-end et bases de données :** PHP, MySQL
+- **Frontend :** React, HTML5, CSS3
+- **Backend :** Node.js, PHP
+- **Base de données :** MySQL
 - **Outils :** Git, GitHub
+- **Bureautique :** Microsoft Word, Excel, PowerPoint
 
 ## Projets
 
@@ -18,9 +20,3 @@ Application web développée avec JavaScript.
 
 ### [Portfolio](https://github.com/hamadin-el-mostapha/portfolio-el-mostapha)
 Mon portfolio personnel, également disponible en ligne : [portfolio-el-mostapha.vercel.app](https://portfolio-el-mostapha.vercel.app/)
-
-## Contact
-
-- **Portfolio :** https://portfolio-el-mostapha.vercel.app/
-- **LinkedIn :** https://www.linkedin.com/in/hamadin-el-mostapha-b40749457/
-- **Localisation :** Béni Mellal, Maroc
