@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hamadin El Mostapha
 
-<!--
-**hamadin-el-mostapha/hamadin-el-mostapha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Développeur Web Full Stack
 
-Here are some ideas to get you started:
+Basé à Béni Mellal, au Maroc, je conçois et développe des applications web complètes, de l’interface utilisateur à la logique serveur et aux bases de données. Je mets l’accent sur des interfaces claires, un code structuré et des fonctionnalités utiles au quotidien.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Compétences
+
+- **Langages :** JavaScript, PHP, Python
+- **Front-end :** React
+- **Back-end et bases de données :** PHP, MySQL
+- **Outils :** Git, GitHub
+
+## Projets
+
+### [LettMotes](https://github.com/hamadin-el-mostapha/LettMotes)
+Application web développée avec JavaScript.
+
+### [Portfolio](https://github.com/hamadin-el-mostapha/portfolio-el-mostapha)
+Mon portfolio personnel, également disponible en ligne : [portfolio-el-mostapha.vercel.app](https://portfolio-el-mostapha.vercel.app/)
+
+## Contact
+
+- **Portfolio :** https://portfolio-el-mostapha.vercel.app/
+- **LinkedIn :** https://www.linkedin.com/in/hamadin-el-mostapha-b40749457/
+- **Localisation :** Béni Mellal, Maroc
